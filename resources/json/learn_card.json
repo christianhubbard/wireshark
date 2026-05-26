@@ -22,9 +22,9 @@
 		},
 		{
 			"url": "https://www.wireshark.org/docs/wsdg_html_chunked/",
-			"label": "Developer Documentation",
-			"short_label": "Dev Docs",
-			"tooltip": "Read the Wireshark developer documentation online.",
+			"label": "Contributor Guide",
+			"short_label": "Contrib",
+			"tooltip": "Read the Wireshark Developer's Guide for build, contribution, and architecture instructions.",
 			"scheme": "dev"
 		},
 		{
